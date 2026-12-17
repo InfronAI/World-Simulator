@@ -1,0 +1,97 @@
+aside > .panel { min-height: 0 }
+.edit-tools { flex: none; padding: 7px var(--inset); gap: 3px; border-top: 1px solid var(--line); background: #14181d }
+.edit-tools > .flat { margin-right: auto; font-size: 12px }
+.edit-tools .icon svg { width: 16px }
+.edit-tools .icon:disabled { opacity: .38 }
+.version-list { margin: 15px 0 19px; max-height: 40dvh }
+.snapshot-action, .snapshot-form { margin-top: 10px }
+.snapshot-form input { min-width: 0; flex: 1 }
+.version-list button, .add-types button { width: 100%; text-align: left; padding: 11px; border-radius: 8px; gap: 11px }
+.version-list button span, .add-types button span { display: flex; flex-direction: column; gap: 5px; flex: 1; overflow-wrap: anywhere }
+.version-list button strong { font-size: 13px; font-weight: 540 }
+.version-list button:hover, .add-types button:hover { background: #232c31 }
+.version-list button[aria-pressed=true] { background: var(--accent-bg); color: var(--mint) }
+.add-types > p { margin-bottom: 16px }
+.add-types button { border: 1px solid var(--edge); padding: 16px; margin-top: 10px }
+.add-types button > svg:first-child { color: var(--mint); width: 22px; height: 22px }
+.object-editor { font-size: 13px; color: var(--sub) }
+.object-editor label { display: flex; flex-direction: column; gap: 6px; margin-top: 14px; min-width: 0 }
+.object-editor input { min-height: 35px; padding: 6px 10px }
+.object-editor fieldset { min-inline-size: 0; border: 0; margin: 16px 0 0; padding: 0 }
+.object-editor legend { padding: 0 }
+.object-editor fieldset label { flex: 1; flex-direction: row; align-items: center; color: var(--muted); margin-top: 6px; font-size: 11px }
+.object-editor fieldset input { padding-inline: 6px; font-size: 13px }
+.editor-options { gap: 18px }
+.editor-options > label { flex-direction: row; align-items: center; gap: 8px; white-space: nowrap }
+.editor-options input { width: 86px }
+.editor-options .check-label input { width: 15px; accent-color: var(--mint) }
+.editor-submit { margin-top: 23px; justify-content: flex-end }
+.editor-submit > .icon { margin-right: auto }
+.editor-submit > .icon:hover { color: #ffae8e }
+.conversion { color: var(--mint); margin: 19px 0 3px; justify-content: center; line-height: 1.6 }
+.check-result { background: var(--accent-bg); color: var(--mint); margin: 10px 0 0; padding: 8px 10px; border-radius: 7px; font-size: 12px; line-height: 1.7; font-variant-numeric: tabular-nums }
+.check-result.review { color: #ffc18a; background: #392d23 }
+.check-result strong, .record .check-result strong { display: block; font-size: 12px; font-weight: 600 }
+.check-result span { display: block }
+.object-editor > .primary { margin-top: 18px }
+.item .custom-icon { display: grid; place-items: center; width: 54px; height: 44px; border-radius: 7px; color: #99ebd6; background: var(--accent-bg); flex: none }
+.item .custom-icon.obstacle { color: #fbb567; background: #392e21 }
+.detail .back-row { margin-bottom: 15px }
+.detail .back-row .back { margin-bottom: 0 }
+.detail .back-row .icon { color: var(--sub) }
+.detail .back-row .icon svg { width: 16px }
+.detail .manual-note { background: #1c2427; color: #aeded2; display: flex; align-items: center; padding: 13px 15px; line-height: 1.5; font-size: 13px; gap: 9px; border-radius: 9px }
+.record .calibrate { margin-top: 10px; font-size: 12px; color: var(--mint) }
+.scale-note { background: #1b2b2c; border: 1px solid #234340; border-radius: 8px; line-height: 1.7; color: var(--mint); font-size: 12px; margin-top: 12px; padding: 9px 11px }
+.scale-note button { color: var(--mint); font-size: 12px }
+.pick-banner { position: absolute; bottom: 22px; left: 50%; transform: translateX(-50%); padding: 8px 10px 8px 15px; display: flex; align-items: center; gap: 10px; font-size: 13px; white-space: nowrap; color: var(--mint); max-width: 94% }
+.pick-banner button { color: var(--sub) }
+@media(max-width:760px) {
+  .edit-tools { padding: 3px var(--inset) }
+  .edit-tools .icon { height: 25px }
+  .pick-banner { white-space: normal; width: max-content; bottom: 10px; line-height: 1.6 }
+  .pick-banner button { white-space: nowrap }
+}
+@media(max-width:440px) {
+  .object-editor fieldset .row { gap: 5px }
+  .object-editor fieldset label { flex-direction: column; align-items: flex-start; gap: 3px }
+  .editor-options > label { font-size: 12px }
+  .editor-options { gap: 9px }
+  .editor-options > label:first-child { flex: 1 }
+  .editor-options input { width: 70px }
+  .dialog-body:has(.object-editor) { padding: 17px }
+}
+.object-actions { gap: 3px }
+.object-actions button[aria-pressed=true] { background: var(--accent-bg); color: var(--mint) }
+.item .custom-icon svg { width: 19px }
+.record:has(.calibrate) { height: auto }
+.detail h2 { overflow-wrap: anywhere }
+.evidence { container-type: size; background: #0e1012 }
+.source-frame { position: relative; width: min(100%, calc(100cqh * var(--frame-aspect, 1.33333))); aspect-ratio: var(--frame-aspect, 1.33333); overflow: hidden }
+.image-box { position: absolute; border: 1.5px solid var(--mint); background: #57ffca11; box-shadow: 0 0 0 1px #031e1990, 0 0 0 500px #08141333; border-radius: 3px }
+.impact { margin-top:15px; border:1px solid #314048; background:#141c22; border-radius:8px }
+.impact-toggle { font-size:12px; padding:9px 11px; justify-content:flex-start; gap:7px; width:100%; color:var(--mint) }
+.impact-toggle svg { width:15px; height:15px }
+.impact-toggle svg:last-child { margin-left:auto; color:var(--sub) }
+.impact-toggle[aria-expanded=true] svg:last-child { transform:rotate(90deg) }
+.impact-preview { display:grid; grid-template-columns:40% 1fr; align-items:center; gap:12px; padding:0 10px 10px; font-size:12px; line-height:1.7; font-variant-numeric:tabular-nums }
+.impact-preview canvas { position:static; display:block; margin:auto; width:auto; height:auto; max-width:100%; max-height:136px; border-radius:5px }
+.impact-preview canvas[data-movable=true] { cursor:crosshair }
+.impact-preview b { display:block; color:var(--text,#edf5f6); font-size:15px; font-weight:550 }
+.impact-preview strong { font-weight:450 }
+.impact-preview em,.impact-preview .gain { font-style:normal; color:#ffab78 }
+.impact-preview .gain { color:#75f6c3 }
+.impact-preview>div>em,.impact-preview>div>.gain { display:block }
+.impact-preview p { margin:3px 0 0; color:var(--sub); font-size:11px }
+.impact>p { padding:0 10px 10px; font-size:12px }
+@media(max-width:440px) {
+  .impact-preview { grid-template-columns:37% 1fr; gap:8px; font-size:11px }
+  .impact-preview b { font-size:13px }
+}
+.object-editor:has(.impact-preview) .editor-submit { margin-top:14px }
+@media(max-height:850px), (max-width:440px) {
+  .object-editor:has(.impact-preview)>label { margin-top:9px; gap:4px }
+  .object-editor:has(.impact-preview) fieldset { margin-top:10px }
+  .object-editor:has(.impact-preview) .intro { margin-top:6px }
+  .object-editor .impact { margin-top:10px }
+}

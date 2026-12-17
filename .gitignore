@@ -1,0 +1,16 @@
+node_modules/
+dist/
+release/*
+!release/Scan-Practice/
+!release/World-Simulator-Sample.zip
+.venv
+__pycache__/
+*.pyc
+.DS_Store
+.cache/
+.ruff_cache/
+.env*
+*.tsbuildinfo
+
+xcuserdata/
+*.xcuserstate

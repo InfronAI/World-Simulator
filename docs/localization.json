@@ -1,0 +1,21 @@
+{
+  "total": 576,
+  "accepted": 346,
+  "rejected": 230,
+  "within25cm10deg": 340,
+  "translationMetersAccepted": {
+    "mean": 0.0639343311276147,
+    "median": 0.04287872502503219,
+    "p90": 0.11476558854116592
+  },
+  "rotationDegreesAccepted": {
+    "mean": 1.410107104990441,
+    "median": 0.983665979701354,
+    "p90": 2.5218765497475166
+  },
+  "solveTimeMsAll": {
+    "mean": 73.86484535416673,
+    "median": 71.8492920000026,
+    "p90": 104.22399999999834
+  }
+}

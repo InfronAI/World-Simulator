@@ -1,0 +1,21 @@
+Apple ARKitScenes, validation visit 468267, scan 47331262. See LICENSE.txt.
+64 public RGB images and known camera poses from the teaching sample.
+Converted to an original WorldCapture archive by the iOS simulator test.
+No depth maps, ground-truth labels or original mesh were used.
+The timestamps are simulated. The guidance summary uses the known positions
+and directions of the 64 selected views. The test does not measure live
+tracking or camera quality. The archive contains no user recordings.
+
+The scene in room.zip was reconstructed locally from scan.zip using the 2.5 cm
+setting in World Simulator 0.3.1. It includes camera poses, the observed mesh,
+estimated surfaces, a photo atlas, and automatically detected object candidates.
+
+The refined.zip copy was produced from room.zip and the same public scan.zip
+using World Simulator 0.3.2. It adds 1,412 triangles verified across views.
+The 64 original camera poses, feature index and image atlas are unchanged.
+
+The fusion.zip exercise uses two overlapping subsets of the same 64 public
+frames. The first uses frames 1–52 at 3.5 cm, the second frames 14–64 at
+2.5 cm. World Simulator 0.3.3 reconstructed each subset, then merged the
+two meshes without using stored depth maps. The 103 recorded poses include
+39 repeats. This is a playback exercise, not an independent field trial.

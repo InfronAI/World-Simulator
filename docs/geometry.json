@@ -1,0 +1,17 @@
+{
+  "frames": 121,
+  "validReferencePoints": 6495,
+  "pointsWithMeshHit": 6407,
+  "pointErrorMeters": {
+    "mean": 0.05228492589539095,
+    "median": 0.0338477056219614,
+    "p90": 0.06762523268637848
+  },
+  "validReferencePairs": 508,
+  "pairsWithBothHits": 504,
+  "absoluteLengthErrorMeters": {
+    "mean": 0.03848638115626612,
+    "median": 0.021200330329882666,
+    "p90": 0.04411483737164257
+  }
+}

@@ -1,0 +1,34 @@
+dialog:has(.group-panel) { width:min(680px,94vw); max-height:92dvh }
+.group-open { color:var(--mint); font-size:12px; gap:8px; margin-top:9px; background:#223531; border-radius:7px; padding:8px 10px }
+.group-open svg { width:15px; height:15px }
+.group-panel { display:grid; gap:14px; margin-top:18px; font-size:13px; color:var(--sub) }
+.group-panel p,.group-panel small { line-height:1.6 }
+.group-panel small { font-size:12px; display:block; color:var(--sub) }
+.group-grid,.group-form { display:grid; gap:18px; grid-template-columns:1fr 1fr }
+.group-frame { container-type:size; height:280px; background:#0f1317; display:grid; place-items:center; border-radius:8px; margin-bottom:7px; overflow:hidden; grid-template-columns:100% }
+.group-frame img { width:100%; height:100%; object-fit:contain }
+.group-reference { display:flex;align-items:center;justify-content:space-between;gap:7px;min-height:32px }
+.group-reference small { overflow-wrap:anywhere }
+.group-reference button.flat { font-size:12px; white-space:nowrap; color:var(--mint) }
+.group-reference button:disabled { color:var(--sub) }
+.group-reference svg { width:14px }
+.group-items { height:300px; overflow:auto }
+.group-items>div,.group-items label { display:flex; align-items:center; min-width:0 }
+.group-items>div { border:1px solid var(--edge); padding:7px; border-radius:8px; gap:6px; margin-bottom:7px }
+.group-items label { flex:1; gap:10px; cursor:pointer }
+.group-items input { accent-color:var(--mint) }
+.group-items button { width:32px; height:36px; color:var(--sub); background:#ffffff0a; border-radius:6px }
+.group-items [aria-pressed=true] { color:var(--mint) }
+.group-items [data-picked=true] { border-color:#487870; background:#1e2d2c }
+.group-items label img { width:42px; height:45px; border-radius:4px; object-fit:cover }
+.group-items label div { min-width:0 }
+.group-items label strong { display:block; color:#eee; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; font-weight:510 }
+.group-form strong { display:block; font-size:14px; padding-top:15px; color:#e0eeef; font-weight:530 }
+.group-form input { margin-top:7px; width:100% }
+@media(max-width:580px){
+  .group-grid,.group-form { grid-template-columns:1fr; gap:10px }
+  .group-frame { height:174px }
+  .group-items { height:150px }
+  .group-panel { gap:10px }
+  .group-form strong { padding-top:5px }
+}

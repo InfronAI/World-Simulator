@@ -1,0 +1,28 @@
+{
+  "videoIndex": "3bd06a57b192fd273833c18441a93741f73b97bdd954607e2c264680e21613a6",
+  "referenceIndex": "731dd00a981a8fd61746cfa3568152e53bd159cc89512dbd0677fadb4afda5a4",
+  "rigid": {
+    "matches": 5000,
+    "commonInliers": 4051,
+    "residual": 0.20836,
+    "scale": 1.0,
+    "yaw": 1.7982094,
+    "shift": [
+      0.1811335,
+      -0.0891844,
+      0.187558
+    ]
+  },
+  "similarity": {
+    "matches": 5000,
+    "commonInliers": 4051,
+    "residual": 0.05001,
+    "scale": 0.9153972,
+    "yaw": 1.7982094,
+    "shift": [
+      0.2035381,
+      -0.0121942,
+      0.0936847
+    ]
+  }
+}

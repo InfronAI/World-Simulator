@@ -1,0 +1,234 @@
+header .header-actions { gap: 12px }
+.header-actions .capture-button { min-height: 35px; padding-inline: 13px; font-size: 13px }
+.header-actions .capture-button svg { width: 16px }
+.header-actions .open, .header-actions .guide-link { white-space: nowrap }
+.scene-title h1 { text-overflow: ellipsis; white-space: nowrap; overflow: hidden }
+dialog:has(.workshop) { width: min(550px, 94vw); max-height: 91dvh }
+.workshop { font-size: 13px; line-height: 1.65; color: var(--sub) }
+.workshop p, .quality p { font-size: 13px; line-height: 1.75; color: var(--sub); margin-top: 9px }
+.workshop h3, .job h3 { color: #edf4f6; font-size: 14px; font-weight: 580 }
+.workshop code { display: block; background: #101418; padding: 8px 11px; color: var(--mint); border-radius: 6px; margin-top: 8px; overflow-wrap: anywhere }
+.work-tabs { display: grid; grid-template-columns: repeat(3,1fr); padding: 4px; background: #101419; border-radius: 9px; margin: 15px 0 18px }
+.work-tabs button { color: var(--muted); height: 36px; border-radius: 6px; gap: 6px; white-space: nowrap }
+.work-tabs button svg { width: 16px }
+.work-tabs button[aria-pressed=true] { background: #283335; color: var(--mint); font-weight: 550 }
+.workshop .phone-inbox, .device, .job { padding: 16px; border: 1px solid #323d42; background: #161b20; border-radius: 12px }
+.workshop .phone-inbox { background: linear-gradient(123deg, #19312c, #161c21); border-color: #2d4a43 }
+.workshop .phone-inbox svg, .job h3 svg, .job b { color: var(--mint); vertical-align: middle }
+.workshop .phone-inbox .primary { margin: 16px 0 7px }
+.workshop .phone-inbox .primary svg { color: inherit; width: 16px }
+.workshop .phone-inbox > small { display: block; color: #a5b8b7; text-align: center; font-size: 11px }
+.link-status { gap: 17px }
+.link-status .qr { width: 148px; height: 148px; border-radius: 7px; image-rendering: pixelated }
+.link-status button { margin-top: 13px; color: var(--mint) }
+.job h3 { display: flex; align-items: center; gap: 8px; overflow-wrap: anywhere }
+.job .job-actions { margin-top: 18px }
+.job.failed p, .confirm-delete, .confirm-delete button:last-child { color: #ffad8a }
+.workshop progress { display: block; margin-top: 16px; accent-color: var(--mint); width: 100%; height: 8px }
+.quality { margin-top: 15px }
+.quality-numbers { display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px }
+.quality-numbers > div { display: flex; flex-direction: column; padding: 10px 12px; background: #10151a; border: 1px solid var(--line); border-radius: 7px }
+.quality-numbers b { color: var(--mint); font-size: 17px; font-weight: 550 }
+.quality-numbers em { font-size: 13px; color: var(--sub); font-style: normal }
+.quality p, .build-form p { font-size: 12px; color: var(--muted) }
+.device { margin-top: 12px }
+.device-icon { flex: none; background: var(--line); width: 37px; height: 40px; display: grid; place-items: center; border-radius: 9px }
+.device-icon.connected { color: var(--mint); background: var(--accent-bg) }
+.device-icon svg { width: 21px; height: 21px }
+.source-status { flex: 1 }
+.device .source-status p { margin: 2px 0 0; font-size: 12px; color: #a3adb8 }
+.device summary, .practice { display: flex; color: var(--sub); align-items: center; gap: 8px; user-select: none; cursor: pointer }
+.device summary { margin-top: 12px; padding-top: 11px; border-top: 1px solid var(--line); font-size: 12px }
+.device summary::-webkit-details-marker { display: none }
+.device summary svg { width: 15px }
+.device summary svg:last-child { margin-left: auto }
+.device details[open] summary svg:last-child, .library-actions .down { transform: rotate(90deg) }
+.practice { width: 100%; justify-content: flex-start; text-align: left; margin-top: 15px; padding: 3px 5px 0; gap: 13px }
+.practice > svg { color: var(--mint); width: 17px }
+.practice span, .scan-item span { flex: 1; display: flex; flex-direction: column }
+.practice:hover, .device summary:hover { color: var(--mint) }
+.scan-list { margin-top: 13px; border-top: 1px solid var(--line) }
+.scan-item { border: 1px solid var(--line); gap: 10px; width: 100%; padding: 10px; border-radius: 7px; margin-top: 8px; text-align: left }
+.scan-item[aria-pressed=true] { color: var(--mint); background: var(--accent-bg) }
+.capture-drop { width: 100%; flex-direction: column; gap: 6px; padding: 25px 14px; border: 1px dashed #435758; border-radius: 10px; background: #141a1e }
+.capture-drop:hover, .capture-drop.drag { background: var(--accent-bg); border-color: var(--mint) }
+.capture-drop strong { overflow-wrap: anywhere; max-width: 100%; font-weight: 500; font-size: 14px; color: #ecf5f6 }
+.capture-drop svg { width: 25px; height: 25px; color: var(--mint); margin-bottom: 6px }
+.build-form { margin-top: 17px }
+.build-form label { display: flex; flex: 1; flex-direction: column; min-width: 0; gap: 5px }
+.build-form .height { flex: 0 0 130px }
+.workshop input, .room-input { display: block; width: 100%; min-width: 0; border: 1px solid var(--edge); background: #12161a; padding: 8px 11px; border-radius: 7px; color: #f1f6f6; outline: none; line-height: 1.5; font-size: 14px }
+.workshop input:focus, .room-input:focus { border-color: var(--mint) }
+.build-form .quality-toggle { margin-top: 15px; gap: 6px }
+.quality-toggle > span { margin-right: 4px }
+.quality-toggle button { flex: 1; height: 35px; font-size: 12px; border: 1px solid var(--edge); border-radius: 6px; gap: 5px; white-space: nowrap }
+.quality-toggle button[aria-pressed=true] { color: var(--mint); border-color: #3d6d66; background: var(--accent-bg) }
+.quality-toggle button small { font-size: 11px; color: inherit; opacity: .8 }
+.build-form .primary { margin-top: 15px; min-height: 41px }
+.library-item { border: 1px solid var(--edge); padding: 13px 14px 7px; background: #161a1f; margin-bottom: 12px; border-radius: 10px }
+.library-item:last-child { margin-bottom: 0 }
+.library-item .cover img { width: 78px; height: 61px; border-radius: 6px }
+.library-title { flex-direction: column; min-width: 0; gap: 1px; align-items: flex-start; text-align: left; flex: 1 }
+.library-title strong { font-weight: 550; color: #f4f9fc; font-size: 14px; max-width: 100%; text-overflow: ellipsis; white-space: nowrap; overflow: hidden }
+.library-title strong small { margin-left: 6px; color: var(--mint) }
+.library-title:hover strong { color: var(--mint) }
+.library-item .secondary { padding-inline: 10px; min-height: 32px }
+.library-actions { gap: 5px; margin-top: 6px; border-top: 1px solid var(--line); padding-top: 5px }
+.library-actions .flat { font-size: 12px; margin-right: auto }
+.library-actions .icon svg { width: 15px; height: 15px }
+.library-actions a { display: grid; place-items: center }
+.library-item .quality { margin: 7px 0 }
+.rename { gap: 3px; min-width: 0; flex: 1 }
+.rename input { font-size: 13px; padding: 6px }
+.confirm-delete { margin: 9px 0; flex-wrap: wrap; font-size: 12px }
+.confirm-delete > span { flex: 1; min-width: 130px }
+.library-empty, .offline { padding: 24px 8px 6px; text-align: center }
+.library-empty > svg, .offline > svg { width: 36px; height: 36px; color: var(--mint); margin: 0 auto 12px }
+.offline .flat, .offline .secondary { display: inline-flex; margin: 18px 5px 0; vertical-align: middle }
+@media (min-width: 761px) and (max-width: 1320px) {
+  header .header-actions { gap: 8px }
+  .header-actions .guide-link span { display: none }
+  .header-actions .guide-link { width: 31px }
+}
+@media (min-width: 761px) and (max-width: 1110px) {
+  header:has(.capture-button) { grid-template-columns: 1fr auto auto; gap: 13px }
+}
+@media (min-width: 761px) and (max-width: 970px), (max-width: 555px),
+       (max-width: 760px) and (max-height: 580px) and (orientation: landscape) {
+  .header-actions .capture-button { padding: 0; width: 33px; min-height: 32px }
+  .header-actions .capture-button span, .header-actions .guide-link span { display: none }
+  header .header-actions { gap: 7px }
+}
+@media (min-width: 761px) and (max-width: 833px), (max-width: 432px),
+       (max-width: 620px) and (max-height: 580px) and (orientation: landscape) {
+  .header-actions .open:has(span) { width: 33px; padding: 0 }
+  .header-actions .open span, .header-actions .help-icon { display: none }
+}
+@media (max-width: 500px) {
+  dialog:has(.workshop) .dialog-body { padding: 16px }
+  .work-tabs button { font-size: 12px; gap: 4px }
+  .work-tabs button small { display: none }
+  .workshop .phone-inbox, .device, .job { padding: 13px }
+  .link-status { flex-direction: column; text-align: center }
+  .quality-toggle button { flex-direction: column; height: 47px; gap: 0 }
+  .build-form .height { flex-basis: 105px }
+  .workshop input { font-size: 16px }
+  .library-item .cover img { width: 53px; height: 53px }
+  .library-item .secondary { padding-inline: 7px }
+  .library-title > small { font-size: 10.5px }
+}
+.device .usb-guide { margin-top: 9px }
+.incoming-photo { margin-top: 9px }
+.incoming-photo > small { display: block; margin-top: 7px; font-size: 11px; text-align: center }
+.incoming-photo .phone-inbox { padding: 12px }
+.incoming-photo .link-status { flex-direction: column; text-align: center; gap: 10px }
+.incoming-photo .link-status p { font-size: 12px; margin-top: 3px }
+.incoming-photo .primary { margin-top: 8px }
+.merge-form { border-top: 1px solid var(--line); padding: 12px 0; margin-top: 6px }
+.merge-form label { display: grid; gap: 6px; margin-bottom: 12px; color: var(--sub) }
+.merge-form select { font: inherit; color-scheme: dark }
+.merge-form p { font-size: 12px; color: var(--muted); margin-bottom: 12px }
+.library-actions .merge-toggle { color: var(--mint) }
+@media (max-width:420px) { .library-actions { gap: 1px } .library-actions .flat { gap: 2px } .library-actions .icon { width: 26px } }
+/* The signed app connects automatically. USB and browser upload remain
+   available without interrupting a pending Wi-Fi delivery. */
+.wifi-card { border-radius: 13px; border: 1px solid #334549; background: linear-gradient(117deg,#19272a,#161c21); padding: 16px }
+.wifi-card.online { background: linear-gradient(117deg,#16322d,#161e22); border-color: #335851 }
+.wifi-header, .wifi-symbol, .wifi-foot, .wifi-foot span, .wifi-foot a, .wifi-pair > div, .wifi-incoming h3, .other-device > summary {
+  display:flex; align-items:center; gap:10px
+}
+.wifi-symbol { flex: none; width: 39px; height: 39px; border-radius: 11px; background: #273a3f; color: #bad1d5; justify-content: center }
+.online .wifi-symbol { background: #1e4940; color: var(--mint) }
+.wifi-symbol svg { width: 21px; height: 21px }
+.wifi-header .source-status { min-width: 0 }
+.wifi-header small { color: #a3b7bc; font-size: 12px; font-variant-numeric: tabular-nums; overflow-wrap:anywhere }
+.wifi-header .icon { flex:none; color:#c3d2d4 }
+.wifi-header .icon[aria-expanded=true] { background: #ffffff12; color: var(--mint) }
+.wifi-card > p { margin-top: 13px; line-height: 1.75; color: #c3d1d6 }
+.wifi-card .row { gap: 12px; flex-wrap: wrap }
+.wifi-config, .wifi-list, .wifi-incoming { margin-top: 13px; padding-top: 12px; border-top: 1px solid #ffffff16 }
+.wifi-list { max-height: 244px; overflow-y: auto; padding-top: 4px }
+.wifi-list .scan-item { background: #0c131668; border-color: #ffffff1f; overflow-wrap: anywhere }
+.wifi-list .scan-item[aria-pressed=true] { border-color: #52b9a1; background: #20423c }
+.wifi-list svg { flex: none }
+.wifi-config { font-size: 12px; line-height: 1.55 }
+.wifi-config p, .wifi-incoming p { font-size: 12px; margin: 5px 0 9px; color: #aec0c5 }
+.wifi-foot { margin-top: 15px; justify-content: space-between; flex-wrap:wrap; font-size:12px; color:#9cb1b3; gap: 6px }
+.wifi-foot span, .wifi-foot a { gap:5px }
+.wifi-foot svg { width:14px;height:14px }
+.wifi-foot a { color:var(--mint); text-decoration:none }
+.wifi-config .flat,.wifi-incoming .flat { font-size:12px;color:var(--mint) }
+.wifi-config .confirm-delete { margin-top: 9px }
+.wifi-incoming h3 svg { width: 16px;color:var(--mint) }
+.wifi-pair { margin-top: 14px; text-align: center; padding: 15px 10px; border-radius: 10px; background:#0f1b1e }
+.wifi-pair > div { justify-content:center }
+.wifi-pair > div svg { width: 17px; color: var(--mint) }
+.wifi-pair > strong { display:block; margin:4px 0; font-size: 30px; letter-spacing: .2em; color:var(--mint); font-variant-numeric:tabular-nums }
+.wifi-pair > .row { margin-top: 12px }
+.wifi-card + .phone-inbox, .other-device { margin-top: 10px }
+.other-device { background: #161b20; border:1px solid #323c43; border-radius: 10px }
+.other-device > summary { padding:12px 15px; font-size:13px; cursor:pointer; color:#ccdade; list-style:none }
+.other-device > summary::-webkit-details-marker { display:none }
+.other-device > summary svg { width:16px;height:16px; color:var(--muted) }
+.other-device > summary svg:last-child { margin-left:auto }
+.other-device[open] > summary svg:last-child { transform: rotate(90deg) }
+.other-device .device, .workshop .other-device .phone-inbox { border:0; border-radius:0 0 10px 10px; margin:0; padding-top:4px; background:none }
+@media (max-width: 500px) {
+  .wifi-card { padding:13px }
+  .wifi-header { gap:8px }
+  .wifi-header small {font-size:11px}
+  .wifi-header h3 {font-size:13px}
+  .wifi-symbol { width:32px; height:34px }
+  .wifi-config .row {gap:9px}
+}
+.workshop .fusion-opt { display:flex; align-items:center; flex-direction:row; gap:8px; font-size:13px; color:var(--sub); margin-top:12px; cursor:pointer }
+.workshop .fusion-opt input[type=checkbox] { width:16px; height:16px; margin:0; padding:0; accent-color:var(--mint) }
+.library .inputs-info p { font-size:12px; color:var(--sub); margin-top:12px }
+.library .inputs-info button { color:var(--mint) }
+
+.brand:has(.project-switch) { min-width:0; max-width:100% }
+.brand .project-switch { display:flex; flex-direction:column; align-items:flex-start; min-width:0; max-width:min(248px,18vw); gap:2px; text-align:left; letter-spacing:0 }
+.project-switch small { color:var(--sub); font-size:11px; letter-spacing:.2px; text-overflow:ellipsis; overflow:hidden; max-width:100% }
+.project-switch strong { display:flex; align-items:center; gap:6px; font-size:15px; font-weight:580; max-width:100%; color:#edf5f5 }
+.project-switch strong span, .project-current strong, .project-list span { overflow:hidden; text-overflow:ellipsis; white-space:nowrap }
+.project-switch svg, .project-current > svg:last-child { width:15px; height:15px; color:var(--mint) }
+.project-switch svg { transform:rotate(90deg) }
+.project-switch:hover strong, .project-current:hover strong { color:var(--mint) }
+.project-outside { color:#f7c481; font-size:12px; line-height:1.5; margin-bottom:6px; text-align:left }
+.room-projects { margin-top:16px; padding:10px 12px; background:#141d20; border:1px solid #304442; border-radius:12px }
+.room-projects > .row, .project-move { gap:7px }
+.project-current { flex:1; min-width:0; gap:10px; justify-content:flex-start; padding:2px 0; text-align:left }
+.project-current span { display:grid; min-width:0 }
+.project-current strong { font-size:14px; font-weight:590; color:#f0f5f7 }
+.project-current small { color:#91c9c1; font-size:11px }
+.project-current svg:first-child { color:var(--mint); width:21px; height:21px }
+.project-current[aria-expanded=true] svg:last-child { transform:rotate(180deg) }
+.room-projects .secondary, .project-edit .primary { min-height:32px; padding:0 10px; gap:6px; font-size:12px }
+.room-projects .secondary svg { width:15px }
+.project-hint { display:block; margin:6px 0 0 }
+.project-list { display:grid; gap:4px; max-height:215px; padding-top:9px; margin-top:8px; border-top:1px solid #304442 }
+.project-list button { display:grid; grid-template-columns:44px minmax(0,1fr) auto 16px; text-align:left; gap:10px; align-items:center; color:#d5dfe2; font-size:13px; border-radius:8px; padding:7px; min-height:48px }
+.project-list button:hover { background:#ffffff0d }
+.project-list button[aria-pressed=true] { background:#213d39; color:var(--mint) }
+.project-list button[aria-pressed=true] small { color:#b1d8d2 }
+.project-list button svg:last-child { width:15px }
+.project-list img { width:44px; height:34px; border-radius:5px; background:#101416 }
+.project-edit, .project-move { margin:10px 0 5px }
+.project-edit .flat, .project-move .flat { white-space:nowrap; padding:3px 5px }
+.project-move select { min-width:0; flex:1; font:inherit; border-radius:6px; color-scheme:dark; padding:7px; background:#101419; border:1px solid var(--edge) }
+.empty-project { height:100dvh; padding:clamp(14px,5vw,72px) 12px; display:grid; justify-content:center; align-items:start }
+.empty-project > section { width:min(540px,94vw); padding:clamp(14px,4vw,26px); background:#1a1f24; border-radius:16px; border:1px solid var(--edge) }
+.empty-project > section > a { display:inline-block; margin-top:20px }
+@media(max-width:760px) {
+  .brand .project-switch { max-width:36vw }
+  .project-switch strong { font-size:13px }
+  .project-switch small { font-size:10px }
+}
+@media(max-width:480px) {
+  .project-current svg:first-child { display:none }
+  .project-current { gap:4px }
+  .room-projects { padding:9px }
+  .room-projects > .row { gap:4px }
+  .room-projects .secondary { padding-inline:7px }
+  .project-list button { gap:6px }
+}

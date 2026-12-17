@@ -1,0 +1,58 @@
+dialog:has(.changes) { width:min(810px,95vw) }
+.changes { margin-top:18px; color:var(--sub); font-size:13px }
+.changes p { line-height:1.65; overflow-wrap:anywhere }
+.changes select { max-width:100%; min-width:0; padding:7px; color:#d6e2e6; background:#11161a; border:1px solid var(--line); border-radius:7px; font:inherit; text-overflow:ellipsis }
+.change-pair,.change-source { gap:10px; margin-bottom:12px }
+.change-pair label { display:flex; gap:8px; align-items:center; flex:1; min-width:0; white-space:nowrap }
+.change-pair select,.change-source select { flex:1 }
+.change-source button { font-size:12px; height:34px; padding:0 12px; white-space:nowrap }
+.change-source-names { display:flex; align-items:center; gap:12px; color:var(--muted); font-size:12px; flex-wrap:wrap }
+.changes [role=alert] { margin-top:16px; color:#ffbc8e }
+.change-loading { display:flex; align-items:center; justify-content:center; gap:10px; min-height:180px }
+.change-tabs { border-top:1px solid var(--line); margin-top:14px; padding:12px 0; min-height:60px }
+.change-tabs .row,.change-controls { gap:4px }
+.change-tabs button,.change-controls button,.change-witness button { font-size:12px; padding:8px 12px; color:var(--sub); border-radius:6px }
+.change-tabs button[aria-pressed=true],.change-controls button[aria-pressed=true],.change-witness button { color:var(--mint); background:var(--accent-bg) }
+.change-layout { display:grid; grid-template-columns:minmax(0,1.65fr) minmax(233px,1fr); gap:22px }
+.change-canvas { background:#12181e; border-radius:10px; border:1px solid var(--line); height:min(42dvh,364px); position:relative; overflow:hidden }
+.change-canvas canvas { width:100%; height:100%; object-fit:contain }
+.change-canvas small { position:absolute; right:8px; bottom:7px; background:#12181ec9; border-radius:4px; padding:3px 6px }
+.change-controls { margin-top:9px }
+.change-controls button { flex:1; white-space:nowrap; padding-inline:6px }
+.change-controls button:last-child { border:1px solid var(--line); gap:6px }
+.change-controls svg { width:14px; height:14px }
+.change-stats { padding:8px 0; font-variant-numeric:tabular-nums }
+.change-stats h3 { font-size:19px; margin:8px 0 15px; color:#edf7f4 }
+.change-stats dl { display:grid; grid-template-columns:1fr auto; gap:10px; margin-bottom:14px }
+.change-stats dd { text-align:right; font-weight:550 }
+.change-stats dt:before { display:inline-block; content:''; width:10px; height:10px; border-radius:3px; background:#58debf; margin-right:7px }
+.change-stats dt:nth-of-type(2):before { background:#f2ad67 }
+.change-stats dt:nth-of-type(3):before { background:#f787b1 }
+.change-stats p,.change-foot { font-size:12px; color:var(--muted); margin-top:10px }
+.change-stats p b { color:#e5eeee }
+.change-witness { padding-top:13px; margin-top:15px; border-top:1px solid var(--line); font-size:12px }
+.change-witness label { display:flex; justify-content:space-between; align-items:center }
+.change-witness .row { margin-top:10px; gap:8px }
+.change-witness button { flex:1; padding-inline:5px }
+.change-foot { border-top:1px solid var(--line); padding-top:11px }
+.review-frame span.change-marker { color:#ff90b3; box-shadow:0 0 0 1px #f787b1; z-index:2; background:#f787b119 }
+.review-frame .change-back { pointer-events:auto; position:absolute; top:7%; right:10px; background:#101519dc; color:var(--mint); font-size:12px; padding:8px 12px; border-radius:7px; z-index:3 }
+@media(max-width:680px) {
+  .change-layout { grid-template-columns:1fr; gap:10px }
+  .change-pair { display:grid; grid-template-columns:minmax(0,1fr); gap:5px }
+  .change-source { flex-wrap:wrap; gap:6px }
+  .change-source select { flex-basis:100% }
+  .change-tabs .row { gap:1px }
+  .change-tabs button { padding:7px; font-size:12px }
+  .change-tabs select { font-size:12px }
+  .change-canvas { height:30dvh }
+  .change-stats h3 { font-size:17px; margin:5px 0 10px }
+  .change-stats dl { gap:6px }
+}
+.changes .patch-order { margin-top:12px; grid-template-columns:1fr auto; align-items:center; font-size:12px; padding:10px 13px; gap:7px 12px }
+.changes .patch-order .primary { grid-column:2; grid-row:1/3; font-size:12px; min-height:34px }
+.changes .patch-order p,.changes .patch-order .patch-keep { font-size:12px }
+.changes .patch-order p:only-child,.changes .patch-order [role=alert] {grid-column:1/-1}
+@media(max-width:600px) {
+  .changes .patch-order { display:flex; flex-direction:column; align-items:stretch }
+}

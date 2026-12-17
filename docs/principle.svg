@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 434" width="1200" height="434" role="img" aria-labelledby="title desc">
+<title id="title">From overlapping views to a drivable room</title>
+<desc id="desc">Cameras observe a table and a sofa. Depth fusion places both in a common coordinate system. The rover follows open cells to a viewpoint outside the table clearance zone.</desc>
+<defs>
+<pattern id="grid" width="16" height="16" patternUnits="userSpaceOnUse"><path d="M16 0H0V16" stroke="#c2d8ff" fill="none"/></pattern>
+<pattern id="mesh" width="20" height="16" patternUnits="userSpaceOnUse"><path d="M0 0H20L10 16Z" stroke="#4d86ff" stroke-width=".8" fill="none"/></pattern>
+<pattern id="buffer" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="7" height="7" fill="#d8e6ff"/><path d="M1 0V7" stroke="#8FB4FF" stroke-width="2"/></pattern>
+<g id="camera"><path d="M0 0L-43 -96H43Z" fill="#0040ff" fill-opacity=".08" stroke="#4d86ff" stroke-dasharray="5 4"/><rect x="-13" y="-5" width="26" height="17" rx="4" fill="#002461"/><path d="M-6 -4L-9 -13H9L6 -4" fill="#0040ff"/></g>
+</defs>
+<rect width="1200" height="434" fill="#f6f9ff"/>
+<g font-family="Arial, sans-serif" fill="#002461" text-anchor="middle">
+<g id="stage-1" transform="translate(194 0)">
+<text x="0" y="50" font-size="29" font-weight="700" fill="#002461">Capture</text>
+<text x="0" y="81" font-size="20" font-weight="400" fill="#004ab9">Overlapping color and depth</text>
+<rect x="-139" y="111" width="278" height="240" fill="white"/>
+<path d="M-139 351V111H139V351H-139" stroke="#8fa4c5" stroke-width="3" fill="url(#grid)"/>
+<rect x="-94" y="123" width="188" height="51" rx="6" fill="#004ab9"/>
+<path d="M-82 168V135H82V168M-28 135V174M28 135V174" stroke="#8fb4ff" stroke-width="2" fill="none"/>
+<rect x="-58" y="217" width="116" height="58" rx="4" fill="#002461"/>
+<use href="#camera" transform="translate(-105 296) rotate(60)"/><use href="#camera" transform="translate(-5 327) rotate(6)"/><use href="#camera" transform="translate(100 300) rotate(-55)"/>
+<text x="0" y="253" font-size="19" font-weight="600" fill="white">Table</text>
+<text x="0" y="399" font-size="19" font-weight="400" fill="#002461">Camera poses align the views.</text>
+</g>
+<g id="stage-2" transform="translate(600 0)">
+<text x="0" y="50" font-size="29" font-weight="700" fill="#002461">Reconstruct</text>
+<text x="0" y="81" font-size="20" font-weight="400" fill="#004ab9">One metric mesh</text>
+<path d="M-169 255L-69 155L169 204L69 342Z" fill="#ebf1ff" stroke="#8fb4ff" stroke-width="2"/>
+<path d="M-169 255L-69 155L169 204L69 342Z" fill="url(#mesh)"/>
+<path d="M-78 204V127L94 162V239Z" fill="#004ab9"/>
+<path d="M94 162L107 149V224L94 239" fill="#002461"/>
+<path d="M-78 127L-65 115L107 149L94 162Z" fill="#8fb4ff"/>
+<path d="M-78 168L94 204L62 237L-109 198Z" fill="#8fb4ff"/>
+<path d="M-109 198L62 237V264L-109 224Z" fill="#004ab9"/>
+<path d="M62 237L94 204V239L62 264Z" fill="#002461"/>
+<path d="M-78 204V127L94 162V204L62 237V264L-109 224V198L-78 168" fill="url(#mesh)"/>
+<path d="M-91 244V278M12 273V309M49 235V269M-56 212V244" stroke="#002461" stroke-width="7"/>
+<path d="M-98 240L-59 203L55 229L15 269Z" fill="#002461"/>
+<path d="M-98 240L-59 203L55 229L15 269Z" fill="url(#mesh)"/>
+<path d="M-98 240L15 269L55 229V236L15 277L-98 248Z" fill="#0040ff"/>
+<text x="0" y="399" font-size="19" font-weight="400" fill="#002461">The table has a 3D footprint.</text>
+</g>
+<g id="stage-3" transform="translate(1006 0)">
+<text x="0" y="50" font-size="29" font-weight="700" fill="#002461">Navigate</text>
+<text x="0" y="81" font-size="20" font-weight="400" fill="#004ab9">5 cm floor cells</text>
+<rect x="-139" y="111" width="278" height="240" fill="white"/>
+<path d="M-139 351V111H139V351H-139" stroke="#8fa4c5" stroke-width="3" fill="url(#grid)"/>
+<rect x="-109" y="116" width="218" height="73" rx="14" fill="url(#buffer)"/><rect x="-74" y="201" width="148" height="90" rx="15" fill="url(#buffer)"/>
+<rect x="-94" y="123" width="188" height="51" rx="6" fill="#004ab9"/>
+<path d="M-82 168V135H82V168M-28 135V174M28 135V174" stroke="#8fb4ff" stroke-width="2" fill="none"/>
+<rect x="-58" y="217" width="116" height="58" rx="4" fill="#002461"/>
+<path d="M-117 218V293Q-117 318 -92 318H9" fill="none" stroke="#0040ff" stroke-width="6" stroke-linecap="round"/><circle cx="-117" cy="218" r="9" fill="#0040ff"/><path d="M-78 309L-63 318L-78 327" fill="none" stroke="#0040ff" stroke-width="5"/><circle cx="9" cy="318" r="13" stroke="#0040ff" stroke-width="5" fill="white"/><path d="M9 303V270" stroke="#0040ff" stroke-dasharray="4 3" stroke-width="3"/>
+<text x="0" y="253" font-size="19" font-weight="600" fill="white">Table</text>
+<text x="0" y="399" font-size="19" font-weight="400" fill="#002461">Stop at a reachable viewpoint.</text>
+</g>
+<path transform="translate(392 229)" d="M-21 0H21M8 -13L21 0L8 13" fill="none" stroke="#0040ff" stroke-width="4"/>
+<path transform="translate(808 229)" d="M-21 0H21M8 -13L21 0L8 13" fill="none" stroke="#0040ff" stroke-width="4"/>
+</g></svg>
