@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="511" viewBox="0 0 1200 511" role="img" aria-labelledby="title desc">
+<title id="title">Can the rover cross the doorway?</title>
+<desc id="desc">The room join exercise pairs two reconstructions at a shared opening. A mission resolves objects, checks the floor and can resume after manual control.</desc>
+<defs>
+<pattern id="grid" width="16" height="16" patternUnits="userSpaceOnUse"><path d="M16 0H0V16" stroke="#c2d8ff" fill="none"/></pattern>
+<pattern id="mesh" width="20" height="16" patternUnits="userSpaceOnUse"><path d="M0 0H20L10 16Z" stroke="#4d86ff" stroke-width=".8" fill="none"/></pattern>
+<pattern id="buffer" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="7" height="7" fill="#d8e6ff"/><path d="M1 0V7" stroke="#8FB4FF" stroke-width="2"/></pattern>
+<g id="camera"><path d="M0 0L-43 -96H43Z" fill="#0040ff" fill-opacity=".08" stroke="#4d86ff" stroke-dasharray="5 4"/><rect x="-13" y="-5" width="26" height="17" rx="4" fill="#002461"/><path d="M-6 -4L-9 -13H9L6 -4" fill="#0040ff"/></g>
+
+<pattern id="loss" width="7" height="7" patternUnits="userSpaceOnUse"><rect width="7" height="7" fill="#ffe8cb"/><path d="M0 7L7 0" stroke="#995417" stroke-width="2"/></pattern>
+</defs>
+<rect x="0" y="0" width="1200" height="511" rx="0" fill="#f6f9fd" stroke="none" stroke-width="2"/>
+<text x="40" y="56" text-anchor="start" font-family="Gelasio, Georgia, serif" font-size="36" font-weight="600" fill="#002461">Can the rover cross the doorway?</text>
+<text x="1156" y="53" text-anchor="end" font-family="General Sans, Arial, sans-serif" font-size="20" font-weight="700" fill="#004ab9">JOIN   /   PLAN   /   RECOVER</text>
+<g id="linked-regions" transform="translate(43 101)">
+<rect x="0" y="0" width="524" height="271" rx="5" fill="url(#grid)" stroke="#002461" stroke-width="4"/>
+<rect x="5" y="5" width="249" height="261" rx="0" fill="#e6f0ff" stroke="none" stroke-width="2"/>
+<rect x="5" y="5" width="249" height="261" rx="0" fill="url(#grid)" stroke="none" stroke-width="2"/>
+<path d="M258 0V91M258 180V271" fill="none" stroke="#002461" stroke-width="7" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M258 91V180" fill="none" stroke="#0040ff" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 6"/>
+<text x="125" y="39" text-anchor="middle" font-family="General Sans, Arial, sans-serif" font-size="23" font-weight="700" fill="#004ab9">Living room</text>
+<text x="391" y="39" text-anchor="middle" font-family="General Sans, Arial, sans-serif" font-size="23" font-weight="700" fill="#004ab9">Dining area</text>
+<rect x="25" y="62" width="140" height="51" rx="7" fill="#004ab9" stroke="none" stroke-width="2"/>
+<path d="M34 105V73H156V105M95 73V112" fill="none" stroke="#8fb4ff" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="385" y="88" width="80" height="121" rx="10" fill="#002461" stroke="none" stroke-width="2"/>
+<rect x="360" y="95" width="19" height="23" rx="4" fill="#004ab9" stroke="none" stroke-width="2"/>
+<rect x="360" y="138" width="19" height="23" rx="4" fill="#004ab9" stroke="none" stroke-width="2"/>
+<rect x="360" y="181" width="19" height="23" rx="4" fill="#004ab9" stroke="none" stroke-width="2"/>
+<rect x="471" y="95" width="19" height="23" rx="4" fill="#004ab9" stroke="none" stroke-width="2"/>
+<rect x="471" y="138" width="19" height="23" rx="4" fill="#004ab9" stroke="none" stroke-width="2"/>
+<rect x="471" y="181" width="19" height="23" rx="4" fill="#004ab9" stroke="none" stroke-width="2"/>
+<path d="M68 214V151Q68 134 85 134H332" fill="none" stroke="#0040ff" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M332 153H104Q86 153 86 171V214" fill="none" stroke="#004ab9" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 6"/>
+<path d="M208 125L220 134L208 143M292 145L282 153L292 161" fill="none" stroke="#0040ff" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+<circle cx="77" cy="214" r="11" fill="#fff" stroke="#002461" stroke-width="4"/>
+<circle cx="332" cy="134" r="9" fill="#0040ff" stroke="none" stroke-width="2"/>
+<circle cx="94" cy="134" r="9" fill="#0040ff" stroke="none" stroke-width="2"/>
+<text x="77" y="252" text-anchor="middle" font-family="General Sans, Arial, sans-serif" font-size="21" font-weight="600" fill="#002461">Start</text>
+<text x="257" y="302" text-anchor="middle" font-family="General Sans, Arial, sans-serif" font-size="22" font-weight="600" fill="#004ab9">Shared opening   /   1.36 m</text>
+</g>
+<g id="steps" transform="translate(630 0)">
+<path d="M15 116v79" fill="none" stroke="#8fb4ff" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<circle cx="15" cy="111" r="17" fill="#004ab9" stroke="none" stroke-width="2"/>
+<text x="15" y="118" text-anchor="middle" font-family="General Sans, Arial, sans-serif" font-size="19" font-weight="700" fill="#fff">1</text>
+<text x="53" y="118" text-anchor="start" font-family="General Sans, Arial, sans-serif" font-size="24" font-weight="700" fill="#002461">Pair the opening</text>
+<text x="53" y="148" text-anchor="start" font-family="General Sans, Arial, sans-serif" font-size="21" font-weight="400" fill="#415876">Check width, direction and floor continuity.</text>
+<path d="M15 197v79" fill="none" stroke="#8fb4ff" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<circle cx="15" cy="192" r="17" fill="#004ab9" stroke="none" stroke-width="2"/>
+<text x="15" y="199" text-anchor="middle" font-family="General Sans, Arial, sans-serif" font-size="19" font-weight="700" fill="#fff">2</text>
+<text x="53" y="199" text-anchor="start" font-family="General Sans, Arial, sans-serif" font-size="24" font-weight="700" fill="#002461">Resolve each stop</text>
+<text x="53" y="229" text-anchor="start" font-family="General Sans, Arial, sans-serif" font-size="21" font-weight="400" fill="#415876">Choose an object if several labels match.</text>
+<path d="M15 278v79" fill="none" stroke="#8fb4ff" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<circle cx="15" cy="273" r="17" fill="#004ab9" stroke="none" stroke-width="2"/>
+<text x="15" y="280" text-anchor="middle" font-family="General Sans, Arial, sans-serif" font-size="19" font-weight="700" fill="#fff">3</text>
+<text x="53" y="280" text-anchor="start" font-family="General Sans, Arial, sans-serif" font-size="24" font-weight="700" fill="#002461">Check the route</text>
+<text x="53" y="310" text-anchor="start" font-family="General Sans, Arial, sans-serif" font-size="21" font-weight="400" fill="#415876">Inspect blocked cells or skip a stop explicitly.</text>
+<circle cx="15" cy="354" r="17" fill="#004ab9" stroke="none" stroke-width="2"/>
+<text x="15" y="361" text-anchor="middle" font-family="General Sans, Arial, sans-serif" font-size="19" font-weight="700" fill="#fff">4</text>
+<text x="53" y="361" text-anchor="start" font-family="General Sans, Arial, sans-serif" font-size="24" font-weight="700" fill="#002461">Take control</text>
+<text x="53" y="391" text-anchor="start" font-family="General Sans, Arial, sans-serif" font-size="21" font-weight="400" fill="#415876">Drive manually, then replan from here.</text>
+</g>
+<rect x="0" y="447" width="1200" height="64" rx="0" fill="#002461" stroke="none" stroke-width="2"/>
+<text x="600" y="487" text-anchor="middle" font-family="General Sans, Arial, sans-serif" font-size="23" font-weight="600" fill="#fff">Doorway exercise     /     3.2795 m round trip     /     2 crossings     /     0 simulated collisions</text>
+</svg>

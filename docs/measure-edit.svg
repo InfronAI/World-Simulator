@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="434" viewBox="0 0 1200 434" role="img" aria-labelledby="title desc">
+<title id="title">From a measured edge to a new layout</title>
+<desc id="desc">Measure on reconstructed surfaces, calibrate with a known distance and verify a second distance. Separate a furniture mesh before testing a new position.</desc>
+<defs>
+<pattern id="grid" width="16" height="16" patternUnits="userSpaceOnUse"><path d="M16 0H0V16" stroke="#c2d8ff" fill="none"/></pattern>
+<pattern id="mesh" width="20" height="16" patternUnits="userSpaceOnUse"><path d="M0 0H20L10 16Z" stroke="#4d86ff" stroke-width=".8" fill="none"/></pattern>
+<pattern id="buffer" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="7" height="7" fill="#d8e6ff"/><path d="M1 0V7" stroke="#8FB4FF" stroke-width="2"/></pattern>
+<g id="camera"><path d="M0 0L-43 -96H43Z" fill="#0040ff" fill-opacity=".08" stroke="#4d86ff" stroke-dasharray="5 4"/><rect x="-13" y="-5" width="26" height="17" rx="4" fill="#002461"/><path d="M-6 -4L-9 -13H9L6 -4" fill="#0040ff"/></g>
+
+<pattern id="loss" width="7" height="7" patternUnits="userSpaceOnUse"><rect width="7" height="7" fill="#ffe8cb"/><path d="M0 7L7 0" stroke="#995417" stroke-width="2"/></pattern>
+</defs>
+<rect x="0" y="0" width="1200" height="434" rx="0" fill="#f6f9fd" stroke="none" stroke-width="2"/>
+<text x="40" y="56" text-anchor="start" font-family="Gelasio, Georgia, serif" font-size="36" font-weight="600" fill="#002461">From a measured edge to a new layout</text>
+<text x="1156" y="53" text-anchor="end" font-family="General Sans, Arial, sans-serif" font-size="20" font-weight="700" fill="#004ab9">MEASURE   /   EDIT</text>
+<g id="edit-0" transform="translate(196 94)">
+<path d="M-127 127L-38 38L123 70L39 164Z" fill="url(#grid)" stroke="#8fb4ff" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M-77 83V127M34 107V151M86 52V97M-23 29V73" fill="none" stroke="#002461" stroke-width="7" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M-87 78L-32 22L95 48L40 105Z" fill="#d8e6ff" stroke="#002461" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M-87 78L-32 22L95 48L40 105Z" fill="url(#mesh)" stroke="#004ab9" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M-87 78L40 105L95 48V58L40 116L-87 89Z" fill="#004ab9" stroke="#002461" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M-87 78L40 105" fill="none" stroke="#0040ff" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+<circle cx="-87" cy="78" r="8" fill="#fff" stroke="#0040ff" stroke-width="4"/>
+<circle cx="40" cy="105" r="8" fill="#fff" stroke="#0040ff" stroke-width="4"/>
+<text x="-96" y="58" text-anchor="middle" font-family="General Sans, Arial, sans-serif" font-size="22" font-weight="700" fill="#002461">A</text>
+<text x="62" y="133" text-anchor="middle" font-family="General Sans, Arial, sans-serif" font-size="22" font-weight="700" fill="#002461">B</text>
+</g>
+<g id="edit-1" transform="translate(596 94)">
+<path d="M-127 127L-38 38L123 70L39 164Z" fill="url(#grid)" stroke="#8fb4ff" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M-77 83V127M34 107V151M86 52V97M-23 29V73" fill="none" stroke="#002461" stroke-width="7" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M-87 78L-32 22L95 48L40 105Z" fill="#d8e6ff" stroke="#002461" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M-87 78L-32 22L95 48L40 105Z" fill="url(#mesh)" stroke="#004ab9" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M-87 78L40 105L95 48V58L40 116L-87 89Z" fill="#004ab9" stroke="#002461" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M-96 74L-32 11L104 40L41 111Z M-96 74V137L41 166V111M41 166L104 99V40M-32 11V73" fill="none" stroke="#0040ff" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 6"/>
+<circle cx="-96" cy="74" r="5" fill="#0040ff" stroke="none" stroke-width="2"/>
+<circle cx="-32" cy="11" r="5" fill="#0040ff" stroke="none" stroke-width="2"/>
+<circle cx="104" cy="40" r="5" fill="#0040ff" stroke="none" stroke-width="2"/>
+<circle cx="41" cy="111" r="5" fill="#0040ff" stroke="none" stroke-width="2"/>
+<circle cx="41" cy="166" r="5" fill="#0040ff" stroke="none" stroke-width="2"/>
+<circle cx="-96" cy="137" r="5" fill="#0040ff" stroke="none" stroke-width="2"/>
+<circle cx="104" cy="99" r="5" fill="#0040ff" stroke="none" stroke-width="2"/>
+</g>
+<g id="edit-2" transform="translate(1002 94)">
+<rect x="-142" y="6" width="284" height="162" rx="6" fill="url(#grid)" stroke="#8fb4ff" stroke-width="2"/>
+<rect x="-123" y="19" width="133" height="62" rx="5" fill="url(#buffer)" stroke="#004ab9" stroke-width="2"/>
+<g transform="translate(60 112) rotate(-15)">
+<rect x="-66" y="-31" width="132" height="62" rx="5" fill="#002461" stroke="none" stroke-width="2"/>
+</g>
+<path d="M-61 47Q-67 122 -25 121M-39 108L-25 121L-41 134" fill="none" stroke="#0040ff" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+</g>
+<text x="196" y="315" text-anchor="middle" font-family="General Sans, Arial, sans-serif" font-size="26" font-weight="700" fill="#004ab9">Set the scale</text>
+<text x="196" y="351" text-anchor="middle" font-family="General Sans, Arial, sans-serif" font-size="22" font-weight="400" fill="#415876">Use a known length, then verify</text>
+<text x="196" y="381" text-anchor="middle" font-family="General Sans, Arial, sans-serif" font-size="22" font-weight="400" fill="#415876">a second distance independently.</text>
+<text x="596" y="315" text-anchor="middle" font-family="General Sans, Arial, sans-serif" font-size="26" font-weight="700" fill="#004ab9">Select the furniture</text>
+<text x="596" y="351" text-anchor="middle" font-family="General Sans, Arial, sans-serif" font-size="22" font-weight="400" fill="#415876">Trim the selection and check</text>
+<text x="596" y="381" text-anchor="middle" font-family="General Sans, Arial, sans-serif" font-size="22" font-weight="400" fill="#415876">that the floor stays behind.</text>
+<text x="1002" y="315" text-anchor="middle" font-family="General Sans, Arial, sans-serif" font-size="26" font-weight="700" fill="#004ab9">Try a new position</text>
+<text x="1002" y="351" text-anchor="middle" font-family="General Sans, Arial, sans-serif" font-size="22" font-weight="400" fill="#415876">Move or rotate in plan view.</text>
+<text x="1002" y="381" text-anchor="middle" font-family="General Sans, Arial, sans-serif" font-size="22" font-weight="400" fill="#415876">Preview the mesh and save.</text>
+</svg>

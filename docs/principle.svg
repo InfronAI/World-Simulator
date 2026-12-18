@@ -1,29 +1,31 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 434" width="1200" height="434" role="img" aria-labelledby="title desc">
-<title id="title">From overlapping views to a drivable room</title>
-<desc id="desc">Cameras observe a table and a sofa. Depth fusion places both in a common coordinate system. The rover follows open cells to a viewpoint outside the table clearance zone.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="854" viewBox="0 0 1200 854" role="img" aria-labelledby="title desc">
+<title id="title">One room, from camera frames to rover missions</title>
+<desc id="desc">Overlapping observations produce a mesh and a feature index. Inspect and rescan, locate a photo, measure and edit the layout, or connect rooms. The browser and CLI plan against reconstructed floor cells.</desc>
 <defs>
 <pattern id="grid" width="16" height="16" patternUnits="userSpaceOnUse"><path d="M16 0H0V16" stroke="#c2d8ff" fill="none"/></pattern>
 <pattern id="mesh" width="20" height="16" patternUnits="userSpaceOnUse"><path d="M0 0H20L10 16Z" stroke="#4d86ff" stroke-width=".8" fill="none"/></pattern>
 <pattern id="buffer" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="7" height="7" fill="#d8e6ff"/><path d="M1 0V7" stroke="#8FB4FF" stroke-width="2"/></pattern>
 <g id="camera"><path d="M0 0L-43 -96H43Z" fill="#0040ff" fill-opacity=".08" stroke="#4d86ff" stroke-dasharray="5 4"/><rect x="-13" y="-5" width="26" height="17" rx="4" fill="#002461"/><path d="M-6 -4L-9 -13H9L6 -4" fill="#0040ff"/></g>
+
+<pattern id="loss" width="7" height="7" patternUnits="userSpaceOnUse"><rect width="7" height="7" fill="#ffe8cb"/><path d="M0 7L7 0" stroke="#995417" stroke-width="2"/></pattern>
 </defs>
-<rect width="1200" height="434" fill="#f6f9ff"/>
-<g font-family="Arial, sans-serif" fill="#002461" text-anchor="middle">
+<rect x="0" y="0" width="1200" height="854" rx="0" fill="#f6f9fd" stroke="none" stroke-width="2"/>
+<g font-family="General Sans, Arial, sans-serif" fill="#002461" text-anchor="middle">
 <g id="stage-1" transform="translate(194 0)">
 <text x="0" y="50" font-size="29" font-weight="700" fill="#002461">Capture</text>
-<text x="0" y="81" font-size="20" font-weight="400" fill="#004ab9">Overlapping color and depth</text>
+<text x="0" y="81" font-size="20" font-weight="400" fill="#004ab9">Overlapping camera views</text>
 <rect x="-139" y="111" width="278" height="240" fill="white"/>
 <path d="M-139 351V111H139V351H-139" stroke="#8fa4c5" stroke-width="3" fill="url(#grid)"/>
 <rect x="-94" y="123" width="188" height="51" rx="6" fill="#004ab9"/>
 <path d="M-82 168V135H82V168M-28 135V174M28 135V174" stroke="#8fb4ff" stroke-width="2" fill="none"/>
 <rect x="-58" y="217" width="116" height="58" rx="4" fill="#002461"/>
-<use href="#camera" transform="translate(-105 296) rotate(60)"/><use href="#camera" transform="translate(-5 327) rotate(6)"/><use href="#camera" transform="translate(100 300) rotate(-55)"/>
-<text x="0" y="253" font-size="19" font-weight="600" fill="white">Table</text>
-<text x="0" y="399" font-size="19" font-weight="400" fill="#002461">Camera poses align the views.</text>
+<use xlink:href="#camera" transform="translate(-105 296) rotate(60)"/><use xlink:href="#camera" transform="translate(-5 327) rotate(6)"/><use xlink:href="#camera" transform="translate(100 300) rotate(-55)"/>
+<text x="0" y="253" font-size="22" font-weight="600" fill="white">Table</text>
+<text x="0" y="393" font-size="22" font-weight="400" fill="#002461">iPhone, video or RGB-D frames</text>
 </g>
 <g id="stage-2" transform="translate(600 0)">
 <text x="0" y="50" font-size="29" font-weight="700" fill="#002461">Reconstruct</text>
-<text x="0" y="81" font-size="20" font-weight="400" fill="#004ab9">One metric mesh</text>
+<text x="0" y="81" font-size="20" font-weight="400" fill="#004ab9">Depth fusion and texturing</text>
 <path d="M-169 255L-69 155L169 204L69 342Z" fill="#ebf1ff" stroke="#8fb4ff" stroke-width="2"/>
 <path d="M-169 255L-69 155L169 204L69 342Z" fill="url(#mesh)"/>
 <path d="M-78 204V127L94 162V239Z" fill="#004ab9"/>
@@ -37,11 +39,11 @@
 <path d="M-98 240L-59 203L55 229L15 269Z" fill="#002461"/>
 <path d="M-98 240L-59 203L55 229L15 269Z" fill="url(#mesh)"/>
 <path d="M-98 240L15 269L55 229V236L15 277L-98 248Z" fill="#0040ff"/>
-<text x="0" y="399" font-size="19" font-weight="400" fill="#002461">The table has a 3D footprint.</text>
+<text x="0" y="393" font-size="22" font-weight="400" fill="#002461">Mesh, labels and 3D features</text>
 </g>
 <g id="stage-3" transform="translate(1006 0)">
 <text x="0" y="50" font-size="29" font-weight="700" fill="#002461">Navigate</text>
-<text x="0" y="81" font-size="20" font-weight="400" fill="#004ab9">5 cm floor cells</text>
+<text x="0" y="81" font-size="20" font-weight="400" fill="#004ab9">5 cm cells with clearance</text>
 <rect x="-139" y="111" width="278" height="240" fill="white"/>
 <path d="M-139 351V111H139V351H-139" stroke="#8fa4c5" stroke-width="3" fill="url(#grid)"/>
 <rect x="-109" y="116" width="218" height="73" rx="14" fill="url(#buffer)"/><rect x="-74" y="201" width="148" height="90" rx="15" fill="url(#buffer)"/>
@@ -49,9 +51,68 @@
 <path d="M-82 168V135H82V168M-28 135V174M28 135V174" stroke="#8fb4ff" stroke-width="2" fill="none"/>
 <rect x="-58" y="217" width="116" height="58" rx="4" fill="#002461"/>
 <path d="M-117 218V293Q-117 318 -92 318H9" fill="none" stroke="#0040ff" stroke-width="6" stroke-linecap="round"/><circle cx="-117" cy="218" r="9" fill="#0040ff"/><path d="M-78 309L-63 318L-78 327" fill="none" stroke="#0040ff" stroke-width="5"/><circle cx="9" cy="318" r="13" stroke="#0040ff" stroke-width="5" fill="white"/><path d="M9 303V270" stroke="#0040ff" stroke-dasharray="4 3" stroke-width="3"/>
-<text x="0" y="253" font-size="19" font-weight="600" fill="white">Table</text>
-<text x="0" y="399" font-size="19" font-weight="400" fill="#002461">Stop at a reachable viewpoint.</text>
+<text x="0" y="253" font-size="22" font-weight="600" fill="white">Table</text>
+<text x="0" y="393" font-size="22" font-weight="400" fill="#002461">Reach a clear viewpoint</text>
 </g>
 <path transform="translate(392 229)" d="M-21 0H21M8 -13L21 0L8 13" fill="none" stroke="#0040ff" stroke-width="4"/>
 <path transform="translate(808 229)" d="M-21 0H21M8 -13L21 0L8 13" fill="none" stroke="#0040ff" stroke-width="4"/>
-</g></svg>
+</g>
+<text x="194" y="425" text-anchor="middle" font-family="General Sans, Arial, sans-serif" font-size="21" font-weight="400" fill="#415876">Free walk or guided scan</text>
+<text x="600" y="425" text-anchor="middle" font-family="General Sans, Arial, sans-serif" font-size="21" font-weight="400" fill="#415876">Inspect scale and coverage</text>
+<text x="1006" y="425" text-anchor="middle" font-family="General Sans, Arial, sans-serif" font-size="21" font-weight="400" fill="#415876">Browser or local JSON agent</text>
+<path d="M600 445V472M154 494V472H1046V494M450 472V494M750 472V494" fill="none" stroke="#8fb4ff" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<circle cx="154" cy="494" r="5" fill="#0040ff" stroke="none" stroke-width="2"/>
+<circle cx="450" cy="494" r="5" fill="#0040ff" stroke="none" stroke-width="2"/>
+<circle cx="750" cy="494" r="5" fill="#0040ff" stroke="none" stroke-width="2"/>
+<circle cx="1046" cy="494" r="5" fill="#0040ff" stroke="none" stroke-width="2"/>
+<g id="branch-0" transform="translate(154 568)">
+<rect x="-84" y="-41" width="168" height="82" rx="8" fill="#fff" stroke="#8fb4ff" stroke-width="2"/>
+<rect x="-79" y="-36" width="158" height="72" rx="0" fill="url(#mesh)" stroke="none" stroke-width="2"/>
+<path d="M-33 -17L-1 -28L26 -4L20 18L-21 26Z" fill="url(#loss)" stroke="#995417" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M-99 -19V-51H-65M65 51H99V19" fill="none" stroke="#0040ff" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+<text x="0" y="93" text-anchor="middle" font-family="General Sans, Arial, sans-serif" font-size="26" font-weight="700" fill="#004ab9">Repair gaps</text>
+<text x="0" y="129" text-anchor="middle" font-family="General Sans, Arial, sans-serif" font-size="22" font-weight="400" fill="#415876">Replay source views</text>
+<text x="0" y="159" text-anchor="middle" font-family="General Sans, Arial, sans-serif" font-size="22" font-weight="400" fill="#415876">Guide a rescan</text>
+<text x="0" y="189" text-anchor="middle" font-family="General Sans, Arial, sans-serif" font-size="22" font-weight="400" fill="#415876">Fuse and recheck</text>
+</g>
+<g id="branch-1" transform="translate(450 568)">
+<rect x="-92" y="-44" width="115" height="88" rx="7" fill="#fff" stroke="#002461" stroke-width="2"/>
+<path d="M-79 27L-49 -7L-30 9L-12 -9L11 27Z" fill="#d8e6ff" stroke="#004ab9" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M-49 -7L69 -35" fill="none" stroke="#0040ff" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 6"/>
+<circle cx="-49" cy="-7" r="4" fill="#0040ff" stroke="none" stroke-width="2"/>
+<circle cx="69" cy="-35" r="6" fill="#004ab9" stroke="none" stroke-width="2"/>
+<path d="M-12 -9L88 0" fill="none" stroke="#0040ff" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 6"/>
+<circle cx="-12" cy="-9" r="4" fill="#0040ff" stroke="none" stroke-width="2"/>
+<circle cx="88" cy="0" r="6" fill="#004ab9" stroke="none" stroke-width="2"/>
+<path d="M-30 9L60 34" fill="none" stroke="#0040ff" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 6"/>
+<circle cx="-30" cy="9" r="4" fill="#0040ff" stroke="none" stroke-width="2"/>
+<circle cx="60" cy="34" r="6" fill="#004ab9" stroke="none" stroke-width="2"/>
+<text x="0" y="93" text-anchor="middle" font-family="General Sans, Arial, sans-serif" font-size="26" font-weight="700" fill="#004ab9">Locate a photo</text>
+<text x="0" y="129" text-anchor="middle" font-family="General Sans, Arial, sans-serif" font-size="22" font-weight="400" fill="#415876">Match image features</text>
+<text x="0" y="159" text-anchor="middle" font-family="General Sans, Arial, sans-serif" font-size="22" font-weight="400" fill="#415876">Estimate camera pose</text>
+<text x="0" y="189" text-anchor="middle" font-family="General Sans, Arial, sans-serif" font-size="22" font-weight="400" fill="#415876">Review or reject</text>
+</g>
+<g id="branch-2" transform="translate(750 568)">
+<rect x="-100" y="-42" width="200" height="84" rx="5" fill="url(#grid)" stroke="#8fb4ff" stroke-width="2"/>
+<rect x="-77" y="-29" width="83" height="40" rx="4" fill="url(#buffer)" stroke="#004ab9" stroke-width="2"/>
+<rect x="1" y="-10" width="82" height="40" rx="4" fill="#002461" stroke="none" stroke-width="2"/>
+<path d="M-38 -5Q-32 30 -6 24M-18 16L-6 24L-15 36" fill="none" stroke="#0040ff" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+<text x="0" y="93" text-anchor="middle" font-family="General Sans, Arial, sans-serif" font-size="26" font-weight="700" fill="#004ab9">Edit the room</text>
+<text x="0" y="129" text-anchor="middle" font-family="General Sans, Arial, sans-serif" font-size="22" font-weight="400" fill="#415876">Measure and calibrate</text>
+<text x="0" y="159" text-anchor="middle" font-family="General Sans, Arial, sans-serif" font-size="22" font-weight="400" fill="#415876">Move furniture</text>
+<text x="0" y="189" text-anchor="middle" font-family="General Sans, Arial, sans-serif" font-size="22" font-weight="400" fill="#415876">Compare floor access</text>
+</g>
+<g id="branch-3" transform="translate(1046 568)">
+<rect x="-99" y="-44" width="198" height="88" rx="4" fill="url(#grid)" stroke="#002461" stroke-width="4"/>
+<path d="M0 -44V-15M0 15V44" fill="none" stroke="#002461" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M-72 23H-41L-15 0H38L64 -22" fill="none" stroke="#0040ff" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+<circle cx="-72" cy="23" r="7" fill="#0040ff" stroke="none" stroke-width="2"/>
+<circle cx="64" cy="-22" r="9" fill="#fff" stroke="#0040ff" stroke-width="4"/>
+<text x="0" y="93" text-anchor="middle" font-family="General Sans, Arial, sans-serif" font-size="26" font-weight="700" fill="#004ab9">Join rooms</text>
+<text x="0" y="129" text-anchor="middle" font-family="General Sans, Arial, sans-serif" font-size="22" font-weight="400" fill="#415876">Align a doorway</text>
+<text x="0" y="159" text-anchor="middle" font-family="General Sans, Arial, sans-serif" font-size="22" font-weight="400" fill="#415876">Check the floor plan</text>
+<text x="0" y="189" text-anchor="middle" font-family="General Sans, Arial, sans-serif" font-size="22" font-weight="400" fill="#415876">Route across zones</text>
+</g>
+<rect x="0" y="784" width="1200" height="70" rx="0" fill="#002461" stroke="none" stroke-width="2"/>
+<text x="600" y="827" text-anchor="middle" font-family="General Sans, Arial, sans-serif" font-size="22" font-weight="500" fill="#fff">Scene library and version history     /     ZIP import and export     /     SVG plans     /     Offline viewer</text>
+</svg>

@@ -2,7 +2,11 @@
 
 **Turn a room scan into a place where a virtual rover can follow instructions.** Reconstruct the room, locate a photograph, move furniture and test whether a route still works. The browser and the command-line agent use the same scene, object labels and collision grid.
 
-![Three cameras observe a coffee table. A reconstructed mesh gives the table a footprint. The rover follows open floor cells to a viewpoint outside the hatched clearance zone.](docs/principle.svg)
+[![World Simulator in Sunroom. Play the 32-second demo to see what happens when the coffee table moves.](docs/demo.jpg)](https://raw.githubusercontent.com/InfronAI/World-Simulator/main/docs/world-simulator.mp4)
+
+[Watch the demo](https://raw.githubusercontent.com/InfronAI/World-Simulator/main/docs/world-simulator.mp4) · [MP4 file](docs/world-simulator.mp4) · [Illustrated feature guide](docs/how-it-works.md)
+
+In the Sunroom demo, moving the coffee table **0.73 m** reduces the floor the rover can reach from **8.23 m² to 7.57 m²**. Both layouts use the same starting point. The video shows the original route, then compares the two layouts.
 
 ## Try a mission
 
@@ -24,6 +28,12 @@ npm run --silent agent -- --find "sofa"
 npm run --silent agent -- --go "go to Coffee table, go to window sofa, return to start"
 ```
 
+## How it works
+
+![Camera views produce a textured mesh, object labels and a 3D feature index. The same room supports gap repair, photo localization, measurement, furniture edits, doorway alignment and rover missions.](docs/principle.svg)
+
+[Capture and reconstruction](docs/how-it-works.md#capture-and-reconstruct) · [Rescans and repair](docs/how-it-works.md#inspect-and-rescan) · [Photo localization](docs/how-it-works.md#locate-a-photo) · [Measurement and editing](docs/how-it-works.md#measure-and-edit) · [Room joins and recovery](docs/how-it-works.md#connect-rooms-and-run-missions) · [Scene export](docs/how-it-works.md#keep-and-share-a-scene)
+
 ## What the project tests
 
 | Task | What to do | What to check |
@@ -37,6 +47,10 @@ npm run --silent agent -- --go "go to Coffee table, go to window sofa, return to
 ## Why the design matters
 
 **A visual edit has a measurable consequence.** A table occupies space in the scene and on the navigation grid. Moving it lets you test the same instruction against a changed layout. The rover uses 5 cm cells, an 18 cm radius and a 32 cm height. It seeks a reachable observation point near the object and avoids unknown floor.
+
+[![The Sunroom exercise shows 8.23 square meters reachable before the table moves and 7.57 after. Hatching marks lost access and green marks newly accessible cells.](docs/floor-change.svg)](docs/how-it-works.md#compare-layouts)
+
+Run `npm run --silent eval:changes` to [reproduce the floor comparison](docs/how-it-works.md#compare-layouts) and verify that restoring the table restores the original result.
 
 **A plausible surface can still be uncertain.** The viewer can fill gaps for inspection and highlight the inferred areas. Measurements and route planning continue to use reconstructed geometry. Compare an uncertain area with its source views before deciding where to rescan.
 

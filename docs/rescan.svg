@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="492" viewBox="0 0 1200 492" role="img" aria-labelledby="title desc">
+<title id="title">How a second view repairs a gap</title>
+<desc id="desc">Inspect the original camera angle, recapture with overlap and compare the fused copy at the same pose. Hatched areas are gaps. Blue mesh marks observations.</desc>
+<defs>
+<pattern id="grid" width="16" height="16" patternUnits="userSpaceOnUse"><path d="M16 0H0V16" stroke="#c2d8ff" fill="none"/></pattern>
+<pattern id="mesh" width="20" height="16" patternUnits="userSpaceOnUse"><path d="M0 0H20L10 16Z" stroke="#4d86ff" stroke-width=".8" fill="none"/></pattern>
+<pattern id="buffer" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="7" height="7" fill="#d8e6ff"/><path d="M1 0V7" stroke="#8FB4FF" stroke-width="2"/></pattern>
+<g id="camera"><path d="M0 0L-43 -96H43Z" fill="#0040ff" fill-opacity=".08" stroke="#4d86ff" stroke-dasharray="5 4"/><rect x="-13" y="-5" width="26" height="17" rx="4" fill="#002461"/><path d="M-6 -4L-9 -13H9L6 -4" fill="#0040ff"/></g>
+
+<pattern id="loss" width="7" height="7" patternUnits="userSpaceOnUse"><rect width="7" height="7" fill="#ffe8cb"/><path d="M0 7L7 0" stroke="#995417" stroke-width="2"/></pattern>
+</defs>
+<rect x="0" y="0" width="1200" height="492" rx="0" fill="#f6f9fd" stroke="none" stroke-width="2"/>
+<text x="40" y="56" text-anchor="start" font-family="Gelasio, Georgia, serif" font-size="36" font-weight="600" fill="#002461">How a second view repairs a gap</text>
+<text x="1156" y="53" text-anchor="end" font-family="General Sans, Arial, sans-serif" font-size="20" font-weight="700" fill="#004ab9">SCAN   /   REVIEW</text>
+<g id="view-0" transform="translate(194 100)">
+<rect x="-141" y="0" width="282" height="160" rx="7" fill="#fff" stroke="#8fb4ff" stroke-width="2"/>
+<path d="M-139 113L-56 75H139V157H-139Z" fill="url(#grid)" stroke="#8fb4ff" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M-139 3H-56V75L-139 113Z" fill="#d8e6ff" stroke="#8fb4ff" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="-56" y="3" width="194" height="72" rx="0" fill="url(#mesh)" stroke="none" stroke-width="2"/>
+<path d="M-82 100V135M45 100V135M81 78V110" fill="none" stroke="#002461" stroke-width="7" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M-98 97L-54 65H92L48 97Z" fill="#004ab9" stroke="#004ab9" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M-26 28L29 21L61 46L43 75H-19Z" fill="url(#loss)" stroke="#995417" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+</g>
+<g id="view-1" transform="translate(600 100)">
+<rect x="-141" y="0" width="282" height="160" rx="7" fill="#fff" stroke="#8fb4ff" stroke-width="2"/>
+<path d="M-139 113L-56 75H139V157H-139Z" fill="url(#grid)" stroke="#8fb4ff" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M-139 3H-56V75L-139 113Z" fill="#d8e6ff" stroke="#8fb4ff" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="-56" y="3" width="194" height="72" rx="0" fill="url(#mesh)" stroke="none" stroke-width="2"/>
+<path d="M-82 100V135M45 100V135M81 78V110" fill="none" stroke="#002461" stroke-width="7" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M-98 97L-54 65H92L48 97Z" fill="#004ab9" stroke="#004ab9" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<use xlink:href="#camera" transform="translate(-84 131) rotate(48)"/>
+<use xlink:href="#camera" transform="translate(100 128) rotate(-43)"/>
+<path d="M-38 135H52M-28 126L-38 135L-28 144M42 126L52 135L42 144" fill="none" stroke="#0040ff" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+</g>
+<g id="view-2" transform="translate(1006 100)">
+<rect x="-141" y="0" width="282" height="160" rx="7" fill="#fff" stroke="#8fb4ff" stroke-width="2"/>
+<path d="M-139 113L-56 75H139V157H-139Z" fill="url(#grid)" stroke="#8fb4ff" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M-139 3H-56V75L-139 113Z" fill="#d8e6ff" stroke="#8fb4ff" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="-56" y="3" width="194" height="72" rx="0" fill="url(#mesh)" stroke="none" stroke-width="2"/>
+<path d="M-82 100V135M45 100V135M81 78V110" fill="none" stroke="#002461" stroke-width="7" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M-98 97L-54 65H92L48 97Z" fill="#004ab9" stroke="#004ab9" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M-26 28L29 21L61 46L43 75H-19Z" fill="#c5f1e8" stroke="#137669" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M-12 50L7 65L40 32" fill="none" stroke="#137669" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" />
+</g>
+<path d="M361 180h63m-11 -10l11 10 -11 10" fill="none" stroke="#0040ff" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M770 180h63m-11 -10l11 10 -11 10" fill="none" stroke="#0040ff" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+<text x="194" y="310" text-anchor="middle" font-family="General Sans, Arial, sans-serif" font-size="26" font-weight="700" fill="#004ab9">Find a missing surface</text>
+<text x="194" y="346" text-anchor="middle" font-family="General Sans, Arial, sans-serif" font-size="22" font-weight="400" fill="#415876">Replay the camera path. Check</text>
+<text x="194" y="376" text-anchor="middle" font-family="General Sans, Arial, sans-serif" font-size="22" font-weight="400" fill="#415876">coverage against the original photo.</text>
+<text x="600" y="310" text-anchor="middle" font-family="General Sans, Arial, sans-serif" font-size="26" font-weight="700" fill="#004ab9">Capture from both sides</text>
+<text x="600" y="346" text-anchor="middle" font-family="General Sans, Arial, sans-serif" font-size="22" font-weight="400" fill="#415876">Keep a landmark in view as you</text>
+<text x="600" y="376" text-anchor="middle" font-family="General Sans, Arial, sans-serif" font-size="22" font-weight="400" fill="#415876">move to the suggested positions.</text>
+<text x="1006" y="310" text-anchor="middle" font-family="General Sans, Arial, sans-serif" font-size="26" font-weight="700" fill="#004ab9">Verify the fused copy</text>
+<text x="1006" y="346" text-anchor="middle" font-family="General Sans, Arial, sans-serif" font-size="22" font-weight="400" fill="#415876">Compare the same camera rays.</text>
+<text x="1006" y="376" text-anchor="middle" font-family="General Sans, Arial, sans-serif" font-size="22" font-weight="400" fill="#415876">Review any remaining gaps.</text>
+<rect x="27" y="415" width="1146" height="56" rx="8" fill="#d8e6ff" stroke="none" stroke-width="2"/>
+<text x="600" y="451" text-anchor="middle" font-family="General Sans, Arial, sans-serif" font-size="22" font-weight="600" fill="#002461">Estimated fills help you inspect the room. Measurements, photo matching and routes exclude them.</text>
+</svg>
