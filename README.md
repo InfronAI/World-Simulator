@@ -2,9 +2,9 @@
 
 **Turn a room scan into a place where a virtual rover can follow instructions.** Reconstruct the room, locate a photograph, move furniture and test whether a route still works. The browser and the command-line agent use the same scene, object labels and collision grid.
 
-[![World Simulator in Sunroom. Play the 32-second demo to see what happens when the coffee table moves.](docs/demo.jpg)](https://raw.githubusercontent.com/InfronAI/World-Simulator/main/docs/world-simulator.mp4)
+[![World Simulator in Sunroom. Download the 32-second demo to see what happens when the coffee table moves.](docs/demo.webp)](https://raw.githubusercontent.com/InfronAI/World-Simulator/main/docs/world-simulator.mp4)
 
-[Watch the demo](https://raw.githubusercontent.com/InfronAI/World-Simulator/main/docs/world-simulator.mp4) · [MP4 file](docs/world-simulator.mp4) · [Illustrated feature guide](docs/how-it-works.md)
+[Download the 32-second MP4](https://raw.githubusercontent.com/InfronAI/World-Simulator/main/docs/world-simulator.mp4) · [Still cover](docs/demo.jpg) · [Illustrated feature guide](docs/how-it-works.md)
 
 In the Sunroom demo, moving the coffee table **0.73 m** reduces the floor the rover can reach from **8.23 m² to 7.57 m²**. Both layouts use the same starting point. The video shows the original route, then compares the two layouts.
 

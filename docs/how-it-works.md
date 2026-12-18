@@ -1,6 +1,6 @@
 # How World Simulator works
 
-[Watch the 32-second Sunroom demo](world-simulator.mp4) · [Run it locally](../README.md#try-a-mission) · [Check the experiments](validation.md)
+[Download the Sunroom demo](https://raw.githubusercontent.com/InfronAI/World-Simulator/main/docs/world-simulator.mp4) · [Run it locally](../README.md#try-a-mission) · [Check the experiments](validation.md)
 
 The room mesh, photo index and floor grid share coordinates. A photograph can place a camera in that room. A furniture edit can change which floor cells the rover can reach. The workbench keeps the source observations available for comparison.
 
